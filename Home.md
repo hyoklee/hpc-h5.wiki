@@ -2,5 +2,5 @@ Welcome to the hpc-h5 wiki!
 
 # Limitation
 
-* If tests fail due to wall-time limit, the badge will appear as 0 error.
-* If there was no change in HDF5 repo for more than 1 day, the badge will not have any data.
+* If tests fail due to the timeout limit, the badge will show 0 error.
+* If there is no change in HDF5 repository for more than 1 day, the badge will have no data.
