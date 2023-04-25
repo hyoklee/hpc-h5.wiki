@@ -2,6 +2,7 @@ Welcome to the hpc-h5 wiki!
 
 # Limitation
 
+* Sunspot and Polaris do not retain the hourly cron job after maintenance.
 * If tests fail due to the timeout limit, the badge will show 0 error.
 * If there is no change in HDF5 repository for more than 1 day, the badge will have no data.
 
