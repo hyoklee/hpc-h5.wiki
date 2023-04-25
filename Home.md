@@ -2,12 +2,14 @@ Welcome to the hpc-h5 wiki!
 
 # Schedule
 
-| HPC | Minute |
-|-----|--------|
-| Perlmutter | 5 |
-| Frontier | 15 |
-| Polaris | 25 |
-| Sunspot | 35 |
+*m* = minute of the hour
+
+|     HPC    | m  |
+|------------|----|
+| Frontier   | 15 |
+| Perlmutter | 20 |
+| Polaris    | 25 |
+| Sunspot    | 35 |
 
 # Limitation
 
