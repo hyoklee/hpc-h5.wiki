@@ -1,5 +1,14 @@
 Welcome to the hpc-h5 wiki!
 
+# Schedule
+
+| HPC | Minute |
+|-----|--------|
+| Perlmutter | 5 |
+| Frontier | 15 |
+| Polaris | 25 |
+| Sunspot | 35 |
+
 # Limitation
 
 * Sunspot and Polaris do not retain the hourly cron job after maintenance.
