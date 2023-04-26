@@ -1,6 +1,6 @@
 Welcome to the hpc-h5 wiki!
 
-# Schedule
+# GitHub Action Cron Schedule
 
 *m* = minute of the hour
 
