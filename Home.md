@@ -21,5 +21,6 @@ Welcome to the hpc-h5 wiki!
 # Glossary
 
 * fr: Frontier
+* pe: Perlmutter
 * po: Polaris
 * su: Sunspot
