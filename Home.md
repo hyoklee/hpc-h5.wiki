@@ -1,5 +1,15 @@
 Welcome to the hpc-h5 wiki!
 
+# FAQ
+
+## What is this project for?
+
+The goal of this project is to report HDF5 test failures in HPC systems 
+within 2 hours when there is a new commit in HDF5 library.
+
+## What does number mean in the badge?
+It means the number of CTest failures.
+
 # GitHub Action Cron Schedule
 
 *m* = minute of the hour
