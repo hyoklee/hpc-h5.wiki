@@ -7,19 +7,25 @@ Welcome to the hpc-h5 wiki!
 The goal of this project is to report HDF5 test failures in HPC systems 
 within 2 hours when there is a new commit in HDF5 library.
 
-## What does number mean in the badge?
+## What does the number in the badge mean?
 It means the number of CTest failures.
 
 # GitHub Action Cron Schedule
 
 *m* = minute of the hour
 
-|     HPC    | m  |
-|------------|----|
-| Frontier   | 15 |
-| Perlmutter | 20 |
-| Polaris    | 25 |
-| Sunspot    | 35 |
+| HPC | m  |
+|-----|----|
+| fr  | 15 |
+| pe  | 20 |
+| po  | 25 |
+| su  | 35 |
+
+# HPC Cron Schedule
+
+| HPC | m |
+|-----|---|
+| su  | 5 |
 
 # Limitation
 
