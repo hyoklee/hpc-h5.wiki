@@ -10,6 +10,10 @@ within 2 hours when there is a new commit in the [HDF5 library](https://github.c
 ## What does the number in the badge mean?
 It means the number of CTest failures.
 
+## Why does my.cdash.org shows `(empty)` site and `(empty)` build name?
+Serial and parallel test jobs are submitted separately during test.
+They seem to overwrite CDash submission data on a shared (e.g., Lustre) file system.
+
 # GitHub Action Cron Schedule
 
 *m* = minute of the hour
