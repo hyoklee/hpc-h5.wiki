@@ -1,5 +1,12 @@
 Welcome to the hpc-h5 wiki!
 
+# User Guide
+
+Set up cron jobs on the following login nodes.
+
+* uan-0001
+* polaris-login-01
+
 # FAQ
 
 ## What is this project for?
