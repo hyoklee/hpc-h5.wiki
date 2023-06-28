@@ -11,7 +11,8 @@ Set up cron jobs on the following login nodes.
 
 ## Parallel Test Failures
 Sunspot fails parallel tests after maintenance.
-Reset modules.
+Reset modules. Check mpiexec path. 
+It must be `/opt/cray/pe/pals/1.2.12/bin/mpiexec` not `1.2.9`.
 
 # FAQ
 
