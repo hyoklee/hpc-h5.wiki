@@ -2,10 +2,16 @@ Welcome to the hpc-h5 wiki!
 
 # User Guide
 
+## Cron Jobs
+Sunspot removes a cron job after reboot.
 Set up cron jobs on the following login nodes.
 
-* uan-0001
+* uan-0001 (Sunspot)
 * polaris-login-01
+
+## Parallel Test Failures
+Sunspot fails parallel tests after maintenance.
+Reset modules.
 
 # FAQ
 
