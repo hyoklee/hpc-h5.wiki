@@ -20,7 +20,8 @@ Sunspot may fail parallel tests after maintenance.
 ## What is this project for?
 
 The goal of this project is to report HDF5 test failures in HPC systems 
-within 2 hours when there is a new commit in the [HDF5 library](https://github.com/HDFGroup/hdf5).
+within 2 hours or daily 
+when there is a new commit in the [HDF5 library](https://github.com/HDFGroup/hdf5).
 
 ## What does the number in the badge mean?
 It means the number of CTest failures.
@@ -31,23 +32,23 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 
 # GitHub Action Cron Schedule
 
-*m* = minute of the hour
+*m* = minute of the hour (h)
 
-| HPC | m  |
-|-----|----|
-| fr  | 15 |
-| pe  | 20 |
-| po  | 25 |
-| su  | 35 |
+| HPC | m  | h |
+|-----|----|---|
+| fr  | 15 |   |
+| pe  | 20 |   |
+| po  | 25 |   |
+| su  | 35 | 5 |
 
 # HPC Cron Schedule
 
 *m* = minute of the hour
 
-| HPC | m |
-|-----|---|
-| po  | 25|
-| su  | 5 |
+| HPC | m | h |
+|-----|---|---|
+| po  | 25|   |   
+| su  | 5 | 3 |
 
 # Limitation
 
