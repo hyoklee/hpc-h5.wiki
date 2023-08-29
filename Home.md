@@ -38,7 +38,7 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 |-----|----|---|
 | fr  | 15 |   |
 | pe  | 20 |   |
-| po  | 25 |   |
+| po  | 25 | 5 |
 | su  | 35 | 5 |
 
 # HPC Cron Schedule
@@ -47,7 +47,7 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 
 | HPC | m | h |
 |-----|---|---|
-| po  | 25|   |   
+| po  | 25| 3 |   
 | su  | 5 | 3 |
 
 # Limitation
