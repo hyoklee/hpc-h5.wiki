@@ -15,6 +15,9 @@ Sunspot may fail parallel tests after maintenance.
 * Check mpiexec path. 
   * It must be `/opt/cray/pe/pals/1.2.12/bin/mpiexec` not `1.2.9`.
 
+## Sub-filing Test Failures
+* Sunspot fails with icc.
+
 # FAQ
 
 ## What is this project for?
