@@ -37,12 +37,13 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 
 *m* = minute of the hour (h)
 
-| HPC | m  | h |
-|-----|----|---|
-| fr  | 15 |   |
-| pe  | 20 |   |
-| po  | 25 | 5 |
-| su  | 35 | 5 |
+| HPC    | m  | h  |
+|--------|----|----|
+| fr     | 15 |    |
+| pe     | 20 |    |
+| po     | 25 | 5  |
+| po_nv  | 25 | 17 |
+| su     | 35 | 5  |
 
 # HPC Cron Schedule
 
