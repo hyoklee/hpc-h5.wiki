@@ -62,6 +62,7 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 # Glossary
 
 * fr: Frontier
+* nv: [NVHPC](https://developer.nvidia.com/hpc-sdk)
 * pe: Perlmutter
 * po: Polaris
 * su: Sunspot
