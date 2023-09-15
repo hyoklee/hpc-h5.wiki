@@ -15,3 +15,5 @@ Links test failure occurs on Polaris when you build & test HDF5 with
 38: 
 2/3 Test #38: H5TEST-links .....................***Failed    2.54 sec
 ```
+
+Link test failure occurs on Polaris when you use login node and run `make -j test`.
