@@ -40,17 +40,18 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 | HPC    | m  | h  |
 |--------|----|----|
 | fr     | 15 |    |
-| pe     | 20 |    |
+| pe     | 20 | 2  |
 | po     | 25 | 3  |
 | po_nv  | 25 | 15 |
 | su     | 35 | 5  |
 
 # HPC Cron Schedule
 
-*m* = minute of the hour
+*m* = minute of the hour in UTC
 
 | HPC | m | h |
 |-----|---|---|
+| pe  | 35| 19|
 | po  | 25| 3 |   
 | su  | 5 | 3 |
 
