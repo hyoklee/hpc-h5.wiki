@@ -51,9 +51,9 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 
 | HPC | m | h |
 |-----|---|---|
-| pe  | 25| 1|
-| po  | 25| 3 |   
-| su  | 5 | 3 |
+| pe  | 25| 1 |
+| po  | 25| 2 |   
+| su  | 25| 3 |
 
 # Limitation
 
