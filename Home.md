@@ -39,11 +39,11 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 
 | HPC    | m  | h  |
 |--------|----|----|
-| fr     | 15 |    |
+| fr     | 25 | 0  |
 | pe     | 25 | 2  |
 | po     | 25 | 3  |
 | po_nv  | 25 | 15 |
-| su     | 35 | 5  |
+| su     | 25 | 5  |
 
 # HPC Cron Schedule
 
