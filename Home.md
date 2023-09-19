@@ -40,7 +40,7 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 | HPC    | m  | h  |
 |--------|----|----|
 | fr     | 15 |    |
-| pe     | 20 | 2  |
+| pe     | 25 | 2  |
 | po     | 25 | 3  |
 | po_nv  | 25 | 15 |
 | su     | 35 | 5  |
@@ -51,7 +51,7 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 
 | HPC | m | h |
 |-----|---|---|
-| pe  | 35| 19|
+| pe  | 25| 1|
 | po  | 25| 3 |   
 | su  | 5 | 3 |
 
