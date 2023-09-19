@@ -17,3 +17,6 @@ Cron job queue has 24 hour limit. If job time is set to 30 minute, you will get 
 slurmstepd: error: *** JOB 15850386 ON login38 CANCELLED AT 2023-09-19T12:40:57\
  DUE TO TIME LIMIT ***
 ```
+
+# Reference
+1. https://docs.nersc.gov/jobs/policy/
