@@ -40,25 +40,26 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 
 # GitHub Action Cron Schedule
 
-*m* = minute of the hour (h)
+*m* = minute of the hour (h) in UTC
 
 | HPC    | m  | h  |
 |--------|----|------|
 | fr     | 25 | 0    |
 | pe     | 25 | 3,15 |
 | po     | 25 | 4    |
-| po_nv  | 25 | 15   |
+| po_nv  | 25 | 16   |
 | su     | 25 | 5    |
 
 # HPC Cron Schedule
 
-*m* = minute of the hour in UTC
+*m* = minute of the hour (h) in UTC
 
-| HPC | m | h |
-|-----|---|---|
-| pe  | 25| 1 |
-| po  | 25| 2 |   
-| su  | 25| 3 |
+| HPC   | m | h |
+|-------|---|---|
+| pe    | 25| 1 |
+| po    | 25| 2 |
+| po_nv | 25| 14|   
+| su    | 25| 3 |
 
 # Limitation
 
