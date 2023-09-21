@@ -29,21 +29,26 @@ when there is a new commit in the [HDF5 library](https://github.com/HDFGroup/hdf
 ## What does the number in the badge mean?
 It means the number of CTest failures.
 
+## Why doesn't any number shown in the badge?
+HPC cron job finished later than the badge update cron job.
+HPC cron job started late due to HPC system issue.
+
 ## Why does my.cdash.org shows `(empty)` site and `(empty)` build name?
 Serial and parallel test jobs are submitted separately during test.
 They seem to overwrite CDash submission data on a shared (e.g., Lustre) file system.
+
 
 # GitHub Action Cron Schedule
 
 *m* = minute of the hour (h)
 
 | HPC    | m  | h  |
-|--------|----|----|
-| fr     | 25 | 0  |
-| pe     | 25 | 2  |
-| po     | 25 | 4  |
-| po_nv  | 25 | 15 |
-| su     | 25 | 5  |
+|--------|----|------|
+| fr     | 25 | 0    |
+| pe     | 25 | 3,15 |
+| po     | 25 | 4    |
+| po_nv  | 25 | 15   |
+| su     | 25 | 5    |
 
 # HPC Cron Schedule
 
