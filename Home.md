@@ -41,7 +41,7 @@ They seem to overwrite CDash submission data on a shared (e.g., Lustre) file sys
 |--------|----|----|
 | fr     | 25 | 0  |
 | pe     | 25 | 2  |
-| po     | 25 | 3  |
+| po     | 25 | 4  |
 | po_nv  | 25 | 15 |
 | su     | 25 | 5  |
 
