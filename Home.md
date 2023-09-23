@@ -16,7 +16,9 @@ Sunspot may fail parallel tests after maintenance.
   * It must be `/opt/cray/pe/pals/1.2.12/bin/mpiexec` not `1.2.9`.
 
 ## Sub-filing Test Failures
-* Sunspot fails with icc.
+
+* Sunspot fails with icc when 6 nodes are used.
+* `h5fuse.sh` must exist in the current directory. Otherwise, `h5fuse` test function will not run. 
 
 # FAQ
 
