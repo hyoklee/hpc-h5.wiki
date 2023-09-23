@@ -32,8 +32,15 @@ when there is a new commit in the [HDF5 library](https://github.com/HDFGroup/hdf
 It means the number of CTest failures.
 
 ## Why doesn't any number shown in the badge?
-HPC cron job finished later than the badge update cron job.
+
+There are 2 possibilities.
+
+First, HPC cron job finished later than the badge update cron job.
 HPC cron job started late due to HPC system issue.
+
+Second, my.cdash.org has an entry that doesn't report test results.
+If there are multiple entries but there's one that doesn't have results,
+there will be no number when GitHub badge creation Action parsed that entry.
 
 ## Why does my.cdash.org shows `(empty)` site and `(empty)` build name?
 Serial and parallel test jobs are submitted separately during test.
