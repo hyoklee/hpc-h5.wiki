@@ -35,8 +35,9 @@ It means the number of CTest failures.
 
 There are 2 possibilities.
 
-First, HPC cron job finished later than the badge update cron job.
-HPC cron job started late due to HPC system issue.
+First, HPC cron job failed due to the allocated time limit.
+Or, it finished later than the badge update cron job.
+For example, HPC cron job started late due to HPC system issue.
 
 Second, my.cdash.org has an entry that doesn't report test results.
 If there are multiple entries but there's one that doesn't have results,
