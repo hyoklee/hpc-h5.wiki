@@ -24,8 +24,7 @@ Sunspot may fail parallel tests after maintenance.
 
 ## What is this project for?
 
-The goal of this project is to report HDF5 test failures in HPC systems 
-within 2 hours or daily 
+The goal of this project is to report HDF5 test failures daily in HPC systems 
 when there is a new commit in the [HDF5 library](https://github.com/HDFGroup/hdf5).
 
 ## What does the number in the badge mean?
