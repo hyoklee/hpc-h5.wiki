@@ -2,8 +2,12 @@ Welcome to the hpc-h5 wiki!
 
 # User Guide
 
+## About
+
+  This repository provides a quick overview of HDF5 test failures on HPC machines.
+
 ## Cron Jobs
-Sunspot & Polaris remove a cron job after reboot.
+Sunspot & Polaris remove cron jobs after reboot.
 Set up cron jobs on the following login nodes.
 
 * uan-0001 (Sunspot)
