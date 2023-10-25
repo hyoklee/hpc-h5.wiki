@@ -51,6 +51,15 @@ there will be no number when GitHub badge creation Action parsed that entry.
 Serial and parallel test jobs are submitted separately during test.
 They seem to overwrite CDash submission data on a shared (e.g., Lustre) file system.
 
+## Why does `testphdf5` fail on Perlmutter and Polaris with multiple nodes?
+
+This is a bug in the collective read buffering
+code in Cray MPICH's ROMIO that appears to exist in version cray-mpich/8.1.16
+(Polaris) and cray-mpich/8.1.25 (Perlmutter), as well as likely the versions in between.
+
+Please try
+```export MPICH_MPIIO_HINTS='*:romio_cb_read=disable'```
+
 
 # GitHub Action Cron Schedule
 
