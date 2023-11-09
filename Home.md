@@ -47,6 +47,10 @@ Second, my.cdash.org has an entry that doesn't report test results.
 If there are multiple entries but there's one that doesn't have results,
 there will be no number when GitHub badge creation Action parsed that entry.
 
+## Why do numbers in the badge stay same?
+
+Try private browsing mode to see the latest numbers.
+
 ## Why does my.cdash.org shows `(empty)` site and `(empty)` build name?
 Serial and parallel test jobs are submitted separately during test.
 They seem to overwrite CDash submission data on a shared (e.g., Lustre) file system.
