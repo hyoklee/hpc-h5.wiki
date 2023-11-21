@@ -11,7 +11,7 @@ Sunspot & Polaris remove cron jobs after reboot.
 Set up cron jobs on the following login nodes.
 
 * Fr: login15.frontier
-* Po: polaris-login-01
+* Po: polaris-login-04
 * Su: uan-0001 
 
 ## Parallel Test Failures
@@ -64,6 +64,9 @@ code in Cray MPICH's ROMIO that appears to exist in version cray-mpich/8.1.16
 Please try
 ```export MPICH_MPIIO_HINTS='*:romio_cb_read=disable'```
 
+## Why can't I use polaris-login-01?
+
+It is no longer available for ssh as of 2023-11-21.
 
 # GitHub Action Cron Schedule
 
