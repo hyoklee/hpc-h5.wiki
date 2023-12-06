@@ -11,7 +11,7 @@ Sunspot & Polaris remove cron jobs after reboot.
 Set up cron jobs on the following login nodes.
 
 * Fr: login15.frontier
-* Po: polaris-login-04
+* Po: polaris-login-04 (doesn't allow cron jobs any more as of 2023-11-21)
 * Su: uan-0001 
 
 ## Parallel Test Failures
